@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Farnichar3D</string>
+    <string name="title_activity_main">Farnichar3D</string>
+    <string name="package_name">com.farnichar3d.app</string>
+    <string name="custom_url_scheme">com.farnichar3d.app</string>
+</resources>
